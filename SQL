@@ -1,0 +1,6 @@
+--Calculate the number of sales opportunities each month.
+
+SELECT YEAR(engage_date), MONTH(engage_date), COUNT(*)
+FROM dbw_analytics_dev_eastus_1_1715711735713564.default.sales_pipeline
+GROUP BY YEAR(engage_date), MONTH(engage_date)
+ORDER BY count(*) DESC;
